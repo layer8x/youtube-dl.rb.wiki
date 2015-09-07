@@ -45,3 +45,11 @@ YoutubeDL.user_agent
 # => "Mozilla/5.0 (X11; Linux x86_64; rv:10.0) Gecko/20150101 Firefox/20.0 (Chrome)"
 ```
 
+# Download Options
+The gem supports most of the options in youtube-dl. Just pass the options as a hash. These two do the same thing:
+
+```ruby
+YoutubeDL.download "https://www.youtube.com/watch?v=f99njZJod2c", output: "NSP - If We Were Gay.mp4", format: 5, continue: false
+```
+
+    $ youtube-dl -F 5 --output "NSP - If We Were Gay.mp4" --no-continue "https://www.youtube.com/watch?v=f99njZJod2c"
