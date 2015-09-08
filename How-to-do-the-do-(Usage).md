@@ -19,16 +19,18 @@ YoutubeDL.download "https://www.youtube.com/watch?v=gvdf5n-zI14", options
 ```
 
 # Doing more advanced things
-Want to get fancy? Initialize your own `YoutubeDL::Runner` instance.
+Want to get fancy? Initialize your own `YoutubeDL::Video` instance.
 ```ruby
-runner = YoutubeDL::Runner.new(url)
-runner.options.configure do |c|
+video = YoutubeDL::Video.new(https://www.youtube.com/watch?v=m1pchpDD5EU)
+video.options.configure do |c|
   c.get_filename = true
-  c.output = "#{folder}%(title)s.mp3"
+  c.output = "%(title)s.mp3"
   c.simulate = true
   c.extract_audio = true
   c.audio_format = 'mp3'
 end
 
-filename = runner.run.chomp
+video.download
+video.filename # => 'The Chipophone.mp3'
+
 ```
