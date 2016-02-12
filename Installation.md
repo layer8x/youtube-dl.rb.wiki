@@ -55,3 +55,10 @@ And then execute:
 Or install it yourself as:
 
     $ gem install youtube-dl.rb
+
+Installing from source:
+
+    $ git clone https://github.com/layer8x/youtube-dl.rb.git
+    $ cd youtube-dl.rb
+    $ bundle install
+    $ rake install
